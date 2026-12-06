@@ -73,61 +73,84 @@ flowchart LR
 | 🚗 **Rides** (orchestration & transformation) | ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-FF8A3D?style=flat-square&logo=apacheairflow&logoColor=white) ![dbt](https://img.shields.io/badge/dbt-FF8A3D?style=flat-square&logo=dbt&logoColor=white) |
 | 🏦 **Safehouses** (databases & warehouses) | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-8A2BE2?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-8A2BE2?style=flat-square&logo=mysql&logoColor=white) ![Snowflake](https://img.shields.io/badge/Snowflake-8A2BE2?style=flat-square&logo=snowflake&logoColor=white) ![BigQuery](https://img.shields.io/badge/BigQuery-8A2BE2?style=flat-square&logo=googlebigquery&logoColor=white) |
 | 🗺️ **Maps** (BI & visualization) | ![Tableau](https://img.shields.io/badge/Tableau-00A99D?style=flat-square&logo=tableau&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-00A99D?style=flat-square&logo=powerbi&logoColor=white) |
+| 🛵 **Side gigs** (AI, apps & tools) | ![LLMs & RAG](https://img.shields.io/badge/LLMs%20%26%20RAG-00E5D4?style=flat-square&logo=openai&logoColor=1B0B3A) ![JavaScript](https://img.shields.io/badge/JavaScript-00E5D4?style=flat-square&logo=javascript&logoColor=1B0B3A) ![TypeScript](https://img.shields.io/badge/TypeScript-00E5D4?style=flat-square&logo=typescript&logoColor=1B0B3A) ![Rust](https://img.shields.io/badge/Rust-00E5D4?style=flat-square&logo=rust&logoColor=1B0B3A) |
 
 ## Missions
 
+### 🎯 Main story: data and AI
+
 | Mission | Language | Stars | Last updated |
 |:---|:---|:---|:---|
-| 🏠 [**Airbnb Data Pipeline**](https://github.com/gaurav190901/AirBNB) | ![Language](https://img.shields.io/github/languages/top/gaurav190901/AirBNB?style=flat-square&color=ff2e88) | ![Stars](https://img.shields.io/github/stars/gaurav190901/AirBNB?style=flat-square&color=ffd23f) | ![Last commit](https://img.shields.io/github/last-commit/gaurav190901/AirBNB?style=flat-square&color=8a2be2&label=) |
-| 💳 [**Credit Card Transaction Analysis**](https://github.com/gaurav190901/Credit-Card-Transaction-Analysis) | ![Language](https://img.shields.io/github/languages/top/gaurav190901/Credit-Card-Transaction-Analysis?style=flat-square&color=ff2e88) | ![Stars](https://img.shields.io/github/stars/gaurav190901/Credit-Card-Transaction-Analysis?style=flat-square&color=ffd23f) | ![Last commit](https://img.shields.io/github/last-commit/gaurav190901/Credit-Card-Transaction-Analysis?style=flat-square&color=8a2be2&label=) |
-| 🏘️ [**Real Estate EDA**](https://github.com/gaurav190901/Real-Estate-EDA) | ![Language](https://img.shields.io/github/languages/top/gaurav190901/Real-Estate-EDA?style=flat-square&color=ff2e88) | ![Stars](https://img.shields.io/github/stars/gaurav190901/Real-Estate-EDA?style=flat-square&color=ffd23f) | ![Last commit](https://img.shields.io/github/last-commit/gaurav190901/Real-Estate-EDA?style=flat-square&color=8a2be2&label=) |
+| 📣 [**Marketing Campaign Analysis**](https://github.com/gaurav190901/Campaign_overview) | ![Language](https://img.shields.io/github/languages/top/gaurav190901/Campaign_overview?style=flat-square&color=ff2e88) | ![Stars](https://img.shields.io/github/stars/gaurav190901/Campaign_overview?style=flat-square&color=ffd23f) | ![Last commit](https://img.shields.io/github/last-commit/gaurav190901/Campaign_overview?style=flat-square&color=8a2be2&label=) |
+| 🏏 [**Cricket World Cup Analysis**](https://github.com/gaurav190901/Cricket-world-cup-Mentorminds-) | ![Language](https://img.shields.io/github/languages/top/gaurav190901/Cricket-world-cup-Mentorminds-?style=flat-square&color=ff2e88) | ![Stars](https://img.shields.io/github/stars/gaurav190901/Cricket-world-cup-Mentorminds-?style=flat-square&color=ffd23f) | ![Last commit](https://img.shields.io/github/last-commit/gaurav190901/Cricket-world-cup-Mentorminds-?style=flat-square&color=8a2be2&label=) |
+| 📚 [**RAG Research-Paper Q&A**](https://github.com/gaurav190901/rag-research-qa) | ![Language](https://img.shields.io/github/languages/top/gaurav190901/rag-research-qa?style=flat-square&color=ff2e88) | ![Stars](https://img.shields.io/github/stars/gaurav190901/rag-research-qa?style=flat-square&color=ffd23f) | ![Last commit](https://img.shields.io/github/last-commit/gaurav190901/rag-research-qa?style=flat-square&color=8a2be2&label=) |
 
 *Click a mission below for the briefing.*
 
 <details>
-<summary><b>🏠 Airbnb Data Pipeline</b> · Python, SQL, Tableau</summary>
+<summary><b>📣 Marketing Campaign Analysis</b> · Python, Pandas, Power BI</summary>
 <br/>
 
-Batch ETL pipeline that cleans and transforms 48K+ Airbnb listings into an analytics-ready dataset, visualized in Tableau.
+EDA and a three-page Power BI dashboard on 2,240 retail customers: spend across six product categories, purchase channels and responses to six campaigns. Finds that past campaign acceptance is the strongest predictor of response (8.5% vs 82%) and that wine and meat drive 78% of revenue.
 
 ```mermaid
 flowchart LR
-    A[(🎯 Raw Airbnb<br/>listings)] --> B[🚗 Clean & validate<br/>Python] --> C[💵 Transform<br/>SQL] --> D[🗺️ Tableau<br/>dashboard]
+    A[(🎯 Raw campaign<br/>data)] --> B[🚗 Clean & engineer<br/>Python · Pandas] --> C[🔍 EDA<br/>Jupyter] --> D[🗺️ Power BI<br/>dashboard]
 ```
 
-[View repository →](https://github.com/gaurav190901/AirBNB)
+[View repository →](https://github.com/gaurav190901/Campaign_overview)
 
 </details>
 
 <details>
-<summary><b>💳 Credit Card Transaction Analysis</b> · SQL, Power BI</summary>
+<summary><b>🏏 Cricket World Cup Analysis</b> · Python, Jupyter</summary>
 <br/>
 
-Multi-dimensional analysis of credit card transactions using SQL, with interactive Power BI dashboards.
+Analysis of Cricket World Cup player data to find the traits with the most impact on performance, presented as a findings deck.
 
 ```mermaid
 flowchart LR
-    A[(🎯 Transaction<br/>data)] --> B[💵 SQL analysis] --> C[🗺️ Power BI<br/>dashboards]
+    A[(🎯 Match & player<br/>stats)] --> B[💵 Clean & analyse<br/>Jupyter] --> C[💰 Top performance<br/>traits]
 ```
 
-[View repository →](https://github.com/gaurav190901/Credit-Card-Transaction-Analysis)
+[View repository →](https://github.com/gaurav190901/Cricket-world-cup-Mentorminds-)
 
 </details>
 
 <details>
-<summary><b>🏘️ Real Estate EDA</b> · Python, Pandas</summary>
+<summary><b>📚 RAG Research-Paper Q&A</b> · Python, LLMs</summary>
 <br/>
 
-Exploratory data analysis that combines multiple real estate data sources into a clear insight layer.
+Question answering over 8 papers on LLMs and fine-tuning (Transformer, LoRA, QLoRA, RAG and more). Compares RAG against the same LLM without retrieval on 30 manually graded questions, plus a dense vs BM25 retrieval experiment.
 
 ```mermaid
 flowchart LR
-    A[(🎯 Source 1)] --> C[🚗 Merge & clean<br/>Pandas]
-    B[(🎯 Source 2)] --> C
-    C --> D[🔍 Exploratory<br/>analysis] --> E[💰 Insights]
+    A[(🎯 Research<br/>PDFs)] --> B[🚗 Chunk & embed<br/>Python] --> C[🔍 Retrieve<br/>dense · BM25] --> D[🤖 LLM answer] --> E[📊 Graded<br/>evaluation]
 ```
 
-[View repository →](https://github.com/gaurav190901/Real-Estate-EDA)
+[View repository →](https://github.com/gaurav190901/rag-research-qa)
+
+</details>
+
+### 🛵 Side missions: apps and tools
+
+| Mission | Language | Stars | Last updated |
+|:---|:---|:---|:---|
+| 🎙️ [**SpeakUp**](https://github.com/gaurav190901/SpeakUp) | ![Language](https://img.shields.io/github/languages/top/gaurav190901/SpeakUp?style=flat-square&color=ff2e88) | ![Stars](https://img.shields.io/github/stars/gaurav190901/SpeakUp?style=flat-square&color=ffd23f) | ![Last commit](https://img.shields.io/github/last-commit/gaurav190901/SpeakUp?style=flat-square&color=8a2be2&label=) |
+| ⌨️ [**Multilingual Virtual Keyboard**](https://github.com/gaurav190901/Opensource-Multilingual-Virtual-Keyboard) | ![Language](https://img.shields.io/github/languages/top/gaurav190901/Opensource-Multilingual-Virtual-Keyboard?style=flat-square&color=ff2e88) | ![Stars](https://img.shields.io/github/stars/gaurav190901/Opensource-Multilingual-Virtual-Keyboard?style=flat-square&color=ffd23f) | ![Last commit](https://img.shields.io/github/last-commit/gaurav190901/Opensource-Multilingual-Virtual-Keyboard?style=flat-square&color=8a2be2&label=) |
+| 🧩 [**SQL Practice Tracker**](https://github.com/gaurav190901/sql_extension) | ![Language](https://img.shields.io/github/languages/top/gaurav190901/sql_extension?style=flat-square&color=ff2e88) | ![Stars](https://img.shields.io/github/stars/gaurav190901/sql_extension?style=flat-square&color=ffd23f) | ![Last commit](https://img.shields.io/github/last-commit/gaurav190901/sql_extension?style=flat-square&color=8a2be2&label=) |
+| ✦ [**StellarVault**](https://github.com/gaurav190901/stellar-vault) | ![Language](https://img.shields.io/github/languages/top/gaurav190901/stellar-vault?style=flat-square&color=ff2e88) | ![Stars](https://img.shields.io/github/stars/gaurav190901/stellar-vault?style=flat-square&color=ffd23f) | ![Last commit](https://img.shields.io/github/last-commit/gaurav190901/stellar-vault?style=flat-square&color=8a2be2&label=) |
+| 🎨 [**DropGuard**](https://github.com/gaurav190901/private-nft-allowlist) | ![Language](https://img.shields.io/github/languages/top/gaurav190901/private-nft-allowlist?style=flat-square&color=ff2e88) | ![Stars](https://img.shields.io/github/stars/gaurav190901/private-nft-allowlist?style=flat-square&color=ffd23f) | ![Last commit](https://img.shields.io/github/last-commit/gaurav190901/private-nft-allowlist?style=flat-square&color=8a2be2&label=) |
+
+<details>
+<summary><b>Side mission briefings</b> (click to expand)</summary>
+<br/>
+
+- 🎙️ **SpeakUp**: English speaking-practice app that runs locally. Records you on a topic, transcribes with Whisper, and scores fluency, vocabulary, grammar and confidence, with streaks and a progress dashboard.
+- ⌨️ **Multilingual Virtual Keyboard**: dependency-free on-screen keyboard for English, Hindi, Marathi, Telugu, Bengali and Tamil. [Live demo →](https://gaurav190901.github.io/Opensource-Multilingual-Virtual-Keyboard/)
+- 🧩 **SQL Practice Tracker**: browser extension that saves accepted LeetCode and HackerRank SQL solutions to a GitHub repo.
+- ✦ **StellarVault**: on-chain subscription and revenue-sharing protocol on Stellar/Soroban (Rust contracts, Next.js app). [Live demo →](https://stellar-vault-app.netlify.app)
+- 🎨 **DropGuard**: private NFT allowlist claims on the Midnight Preprod network. [Live app →](https://drophouse-nine.vercel.app)
 
 </details>
 
